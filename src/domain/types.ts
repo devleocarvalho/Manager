@@ -319,3 +319,32 @@ export interface Reservation {
   createdAt: string;
 }
 
+export interface CustomerFavoriteItem {
+  menuItemId?: string;
+  name: string;
+  quantity: number;
+  totalSpent: number;
+}
+
+export type CustomerSegment = "vip" | "frequente" | "sumido" | "novo" | "regular";
+
+export interface Customer {
+  id: string;
+  tenant_id: string;
+  name: string;
+  phone: string;
+  email?: string;
+  birthday?: string; // YYYY-MM-DD
+  totalSpent: number;
+  visitCount: number;
+  averageTicket: number;
+  lastVisitAt?: string; // ISO string
+  firstVisitAt?: string; // ISO string
+  favoriteItems: CustomerFavoriteItem[];
+  preferences?: string;
+  tags: string[];
+  notes?: string;
+  createdAt: string;
+  updatedAt: string;
+}
+

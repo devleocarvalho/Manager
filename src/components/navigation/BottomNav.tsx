@@ -14,7 +14,8 @@ import {
   Package, 
   Wallet, 
   LogOut,
-  CalendarCheck 
+  CalendarCheck,
+  Users
 } from "lucide-react";
 import { useAuth } from "../../context/AuthContext";
 import { useLanguage } from "../../context/LanguageContext";
@@ -66,6 +67,13 @@ export function BottomNav() {
                 className="flex items-center gap-2.5 p-3 rounded-2xl bg-primary/10 border border-primary/20 text-xs font-black text-primary col-span-2"
               >
                 <CalendarCheck size={16} /> {t.nav.reservations}
+              </Link>
+              <Link
+                href="/crm"
+                onClick={() => setShowMoreMenu(false)}
+                className="flex items-center gap-2.5 p-3 rounded-2xl bg-primary/10 border border-primary/20 text-xs font-black text-primary col-span-2"
+              >
+                <Users size={16} /> CRM & Clientes
               </Link>
               <Link
                 href="/analytics"

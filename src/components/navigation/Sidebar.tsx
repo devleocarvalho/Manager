@@ -17,7 +17,8 @@ import {
   LogOut, 
   Sparkles,
   Smartphone,
-  CalendarCheck
+  CalendarCheck,
+  Users
 } from "lucide-react";
 import { useAuth } from "../../context/AuthContext";
 import { useLanguage } from "../../context/LanguageContext";
@@ -33,6 +34,7 @@ export function Sidebar() {
     { name: t.nav.cockpit, href: "/", icon: TrendingUp },
     { name: t.nav.analytics, href: "/analytics", icon: BarChart3 },
     { name: t.nav.reservations, href: "/reservas", icon: CalendarCheck },
+    { name: "CRM & Clientes", href: "/crm", icon: Users },
     { name: t.nav.tables, href: "/mesas", icon: UtensilsCrossed },
     { name: t.nav.waiterMode, href: "/garcom", icon: Smartphone },
     { name: t.nav.pos, href: "/pdv", icon: ShoppingCart },
